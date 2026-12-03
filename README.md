@@ -60,20 +60,11 @@ Here are some ideas to get you started: -->
 
 ## ❤️ Let's get connected:
 
-
 <p>
-<a href="https://saitharunvelpula.netlify.app/" target="_blank">
-<img alt="Portfolio" src="https://img.shields.io/badge/Sai_Tharun.tech-9146FF.svg?&style=for-the-badge&logo=appveyor&logoColor=white" height="30px"/>
-</a>
-<a href="https://github.com/sai-tharun-velpula" target="_blank">
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?&style=for-the-badge&logo=github&logoColor=white" height="30px"/>
-</a>
-<a href="https://www.linkedin.com/in/sai-tharun-velpula/" target="_blank">
-<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height="30px"/>
-</a>
-<a href="mailto:saitharun.velpula01@gmail.com" target="_blank">
-<img alt="Email" src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" height="30px"/>
-</a>
+<a href="https://saitharunvelpula.netlify.app/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/SaiTharun.tech-9146FF.svg?&style=for-the-badge&logo=appveyor&logoColor=white" height="30px"/></a>
+<a href="https://github.com/sai-tharun-velpula" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?&style=for-the-badge&logo=github&logoColor=white" height="30px"/></a>
+<a href="https://www.linkedin.com/in/sai-tharun-velpula/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height="30px"/></a>
+<a href="mailto:saitharun.velpula01@gmail.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" height="30px"/></a>
 </p>
 
 
