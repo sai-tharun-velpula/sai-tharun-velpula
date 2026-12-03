@@ -21,7 +21,7 @@ Here are some ideas to get you started: -->
 
 - 🌱 I’m continuously exploring the `Modern .NET Ecosystem`
 
-- 👯 I’m looking to collaborate for `.Net Developement Projects`
+- 👯 I’m open to collaborate for `.Net Developement Projects`
 
 - 🤔 I’m looking for help with `Competitive Programming`
 
