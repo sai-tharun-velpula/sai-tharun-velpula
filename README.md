@@ -1,7 +1,7 @@
 <h1 align="center">Hello<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="60px"> I'm Sai Tharun Velpula</h1>
 
 <!--
-**soumyajit4419/soumyajit4419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**sai-tharun-velpula/sai-tharun-velpula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Here are some ideas to get you started: -->
 
 <div align="center">
@@ -17,11 +17,11 @@ Here are some ideas to get you started: -->
 
 - 🙋‍♂️ All about me is at **[My Website](https://saitharunvelpula.netlify.app/)**
 
-- 🔭 I’m currently working on `Something Intresting`.
+- 🔭 I’m currently working on `Something Intresting` 
 
-- 🌱 I’m currently learning `.NET Full Stack`
+- 🌱 I’m continuously exploring the `Modern .NET Ecosystem`
 
-- 👯 I’m looking to collaborate for `Dev Projects`
+- 👯 I’m looking to collaborate for `.Net Developement Projects`
 
 - 🤔 I’m looking for help with `Competitive Programming`
 
