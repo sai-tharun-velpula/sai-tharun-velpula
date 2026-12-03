@@ -1,61 +1,87 @@
-# Hi, I'm Sai Tharun Velpula 👋
+<h1 align="center">Hello<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="60px"> I'm Sai Tharun Velpula</h1>
 
-🚀 Entry-Level .NET Developer based in Hyderabad, India
+<!--
+**soumyajit4419/soumyajit4419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here are some ideas to get you started: -->
 
-I build web applications using the Microsoft technology stack — from database design to responsive front-ends. I focus on writing clean, maintainable code with secure database integration and role-based access control.
+<div align="center">
+  <img src ="./banner.png" />
+  
+</div>
 
----
+ <br/>
 
-### 🛠️ Tech Stack
+## 👨🏻‍💻 About Me:
 
-**Languages**  
-![C#](https://img.shields.io/badge/-C%23-239120?logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+<img  src="./thoughtworks-gif_dribbble.gif" height="290px" align="right" />
 
-**Frameworks**  
-![ASP.NET](https://img.shields.io/badge/-ASP.NET-512BD4?logo=dotnet&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/-ASP.NET%20MVC-512BD4?logo=dotnet&logoColor=white)
-![ASP.NET Core MVC](https://img.shields.io/badge/-ASP.NET%20Core%20MVC-512BD4?logo=dotnet&logoColor=white)
+- 🙋‍♂️ All about me is at **[My Website](saitharunvelpula.netlify.app)**
 
-**Data Access**  
-![Entity Framework Core](https://img.shields.io/badge/-Entity%20Framework%20Core-512BD4?logo=dotnet&logoColor=white)
-![ADO.NET](https://img.shields.io/badge/-ADO.NET-512BD4?logo=dotnet&logoColor=white)
+- 🔭 I’m currently working on `Something Intresting`.
 
-**Database**  
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+- 🌱 I’m currently learning `.NET Full Stack`
 
-**Web Technologies**  
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white)
+- 👯 I’m looking to collaborate for `Dev Projects`
 
-**Tools**  
-![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-5C2D91?logo=visualstudio&logoColor=white)
+- 🤔 I’m looking for help with `Competitive Programming`
 
----
+- 💬 Ask me about anything, Except Maths :sweat_smile:
 
-### 📌 Featured Projects
+- 👨‍💻 Life Hack: Learn new tech :fire: and share what you have learned :tada:
 
-**[Employee Management System (HRMS)](https://github.com/sai-tharun-velpula/employee-management-system)**  
-`ASP.NET Core MVC` `C#` `EF Core` `SQL Server`  
-A full-featured HR management system covering employee records, departments, designations, attendance, leave management, and payroll — with role-based authentication, authorization, and audit logging.
+- ⚡ Fun fact: I waste most of my time playing games
 
-**[Blood Donor Management System](https://github.com/sai-tharun-velpula/blood-donor-management-system)**  
-`ASP.NET Web Forms` `C#` `ADO.NET` `SQL Server`  
-A centralized platform for donor registration, profile management, and search/filtering by blood group and city. Includes admin and donor authentication, role-based access control, and reporting.
+## 🛠️ Technologies and Tools I use:
 
----
 
-### 🎓 Background
-B.Com in Computer Applications — PVKK Degree College (2022)
+<p>
+<img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" height="25px"/>
+<img alt="ASP.NET" src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="ASP.NET MVC" src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="ASP.NET Web API" src="https://img.shields.io/badge/ASP.NET_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="ASP.NET Core MVC" src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="ASP.NET Core Web API" src="https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="Entity Framework Core" src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="ADO.NET" src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="25px"/>
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="25px"/>
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="25px"/>
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="25px"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="25px"/>
+<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" height="25px"/>
+<img alt="Visual Studio" src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" height="25px"/>
+<img alt="Visual Studio Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="25px"/>
+<img alt="SQL Server Management Studio" src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="25px"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="25px"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="25px"/>
+<img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" height="25px"/>
+</p>
 
----
 
-### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-tharun-velpula)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sai-tharun-velpula)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?logo=netlify&logoColor=white)](https://saitharunvelpula.netlify.app)
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:saitharun.velpula01@gmail.com)
+## ❤️ Let's get connected:
 
----
-⭐️ Open to entry-level .NET Developer opportunities — feel free to reach out!
+
+<p>
+<a href="https://saitharunvelpula.netlify.app/" target="_blank">
+<img alt="Portfolio" src="https://img.shields.io/badge/Sai_Tharun.tech-9146FF.svg?&style=for-the-badge&logo=appveyor&logoColor=white" height="30px"/>
+</a>
+<a href="https://github.com/sai-tharun-velpula" target="_blank">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?&style=for-the-badge&logo=github&logoColor=white" height="30px"/>
+</a>
+<a href="https://www.linkedin.com/in/sai-tharun-velpula/" target="_blank">
+<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height="30px"/>
+</a>
+<a href="mailto:saitharun.velpula01@gmail.com" target="_blank">
+<img alt="Email" src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" height="30px"/>
+</a>
+</p>
+
+
+
+
+## 📊 My GitHub Data:
+
+<div align="center">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=sai-tharun-velpula&show_icons=true" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sai-tharun-velpula" alt="sai-tharun-velpula" />
+</div>
